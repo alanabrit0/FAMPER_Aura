@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Campeonato de Farmar Aura">
     <meta name="author" content="NOME DO AUTOR">
-    <title>Participantes - Campeonato de Farmar Aura</title>
+    <title>Ranking - Campeonato de Farmar Aura</title>
     <link rel="icon" href="imagens/logo.png">
     <link rel="stylesheet" href="css/style.css">
 </head>
@@ -21,8 +21,8 @@
             <nav aria-label="Navegação principal">
                 <ul class="menu">
                     <li><a class="" href="index.html">Início</a></li>
-                    <li><a class="ativo" href="participantes.html">Participantes</a></li>
-                    <li><a class="" href="ranking.html">Ranking</a></li>
+                    <li><a class="" href="participantes.html">Participantes</a></li>
+                    <li><a class="ativo" href="ranking.html">Ranking</a></li>
                     <li><a class="" href="desafios.html">Desafios</a></li>
                     <li><a class="" href="inscricao.html">Inscrição</a></li>
                     <li><a class="" href="midias.html">Mídias</a></li>
@@ -34,80 +34,83 @@
     <main>
         <section>
             <div class="container">
-                <h1 class="titulo-secao">Participantes</h1>
-                <p>Conheça os competidores que estão disputando o topo do ranking.</p>
+                <h1 class="titulo-secao">Ranking Geral</h1>
+                <p class="ranking-aviso">CSS interno aplicado nesta página.</p>
+                <div style="overflow-x:auto">
+                    <table>
+                        <caption>Classificação oficial da temporada</caption>
+                        <colgroup>
+                            <col style="width:12%">
+                            <col style="width:38%">
+                            <col style="width:20%">
+                            <col style="width:30%">
+                        </colgroup>
+                        <thead>
+                            <tr>
+                                <th scope="col">Posição</th>
+                                <th scope="col">Competidor</th>
+                                <th scope="col">Turma</th>
+                                <th scope="col">Pontos</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="lider">
+                                <td>🥇 1º</td>
+                                <td>Sofia “Aura Suprema”</td>
+                                <td>2º B</td>
+                                <td>9.700</td>
+                            </tr>
+                            <tr>
+                                <td>🥈 2º</td>
+                                <td>Ana “Main Character”</td>
+                                <td>2º A</td>
+                                <td>9.400</td>
+                            </tr>
+                            <tr>
+                                <td>🥉 3º</td>
+                                <td>Bia “Boss Final”</td>
+                                <td>3º A</td>
+                                <td>8.900</td>
+                            </tr>
+                            <tr>
+                                <td>4º</td>
+                                <td>Lucas “O Silencioso”</td>
+                                <td>2º A</td>
+                                <td>8.200</td>
+                            </tr>
+                            <tr>
+                                <td>5º</td>
+                                <td>Gabriel “NPC Lendário”</td>
+                                <td>1º B</td>
+                                <td>7.600</td>
+                            </tr>
+                            <tr>
+                                <td>6º</td>
+                                <td>Pedro “Mestre do Intervalo”</td>
+                                <td>1º A</td>
+                                <td>6.900</td>
+                            </tr>
+                        </tbody>
+                        <tfoot>
+                            <tr>
+                                <th colspan="3">Total de pontos</th>
+                                <td>50.700</td>
+                            </tr>
+                        </tfoot>
+                    </table>
+                </div>
+
+                <h2>Medalhas</h2>
                 <div class="grade">
-                    <article class="card">
-                        <figure>
-                            <img src="imagens/participante1.jpg" alt="Retrato estilizado de Lucas">
-                            <figcaption>Lucas — O Silencioso</figcaption>
-                        </figure>
-                        <h2>Lucas</h2>
-                        <p><strong>Especialidade:</strong> Entrada silenciosa</p>
-                        <label for="aura-1">Nível de aura:</label>
-                        <progress id="aura-1" value="82" max="100">82%</progress>
-                        <p><small>Última atualização: <time datetime="2026-08-03">03/08/2026</time></small></p>
-                    </article>
-
-                    <article class="card">
-                        <figure>
-                            <img src="imagens/participante2.jpg" alt="Retrato estilizado de Ana">
-                            <figcaption>Ana — Main Character</figcaption>
-                        </figure>
-                        <h2>Ana</h2>
-                        <p><strong>Especialidade:</strong> Presença de protagonista</p>
-                        <label for="aura-2">Nível de aura:</label>
-                        <progress id="aura-2" value="94" max="100">94%</progress>
-                        <p><small>Última atualização: <time datetime="2026-08-03">03/08/2026</time></small></p>
-                    </article>
-
-                    <article class="card">
-                        <figure>
-                            <img src="imagens/participante3.jpg" alt="Retrato estilizado de Gabriel">
-                            <figcaption>Gabriel — Npc Lendário</figcaption>
-                        </figure>
-                        <h2>Gabriel</h2>
-                        <p><strong>Especialidade:</strong> Missões secretas</p>
-                        <label for="aura-3">Nível de aura:</label>
-                        <progress id="aura-3" value="76" max="100">76%</progress>
-                        <p><small>Última atualização: <time datetime="2026-08-03">03/08/2026</time></small></p>
-                    </article>
-
-                    <article class="card">
-                        <figure>
-                            <img src="imagens/participante4.jpg" alt="Retrato estilizado de Bia">
-                            <figcaption>Bia — Boss Final</figcaption>
-                        </figure>
-                        <h2>Bia</h2>
-                        <p><strong>Especialidade:</strong> Liderança</p>
-                        <label for="aura-4">Nível de aura:</label>
-                        <progress id="aura-4" value="88" max="100">88%</progress>
-                        <p><small>Última atualização: <time datetime="2026-08-03">03/08/2026</time></small></p>
-                    </article>
-
-                    <article class="card">
-                        <figure>
-                            <img src="imagens/participante5.jpg" alt="Retrato estilizado de Pedro">
-                            <figcaption>Pedro — Mestre Do Intervalo</figcaption>
-                        </figure>
-                        <h2>Pedro</h2>
-                        <p><strong>Especialidade:</strong> Domínio do intervalo</p>
-                        <label for="aura-5">Nível de aura:</label>
-                        <progress id="aura-5" value="69" max="100">69%</progress>
-                        <p><small>Última atualização: <time datetime="2026-08-03">03/08/2026</time></small></p>
-                    </article>
-
-                    <article class="card">
-                        <figure>
-                            <img src="imagens/participante6.jpg" alt="Retrato estilizado de Sofia">
-                            <figcaption>Sofia — Aura Suprema</figcaption>
-                        </figure>
-                        <h2>Sofia</h2>
-                        <p><strong>Especialidade:</strong> Criatividade</p>
-                        <label for="aura-6">Nível de aura:</label>
-                        <progress id="aura-6" value="97" max="100">97%</progress>
-                        <p><small>Última atualização: <time datetime="2026-08-03">03/08/2026</time></small></p>
-                    </article>
+                    <figure><img src="imagens/medalha-ouro.png" alt="Medalha de ouro">
+                        <figcaption>Primeiro lugar</figcaption>
+                    </figure>
+                    <figure><img src="imagens/medalha-prata.png" alt="Medalha de prata">
+                        <figcaption>Segundo lugar</figcaption>
+                    </figure>
+                    <figure><img src="imagens/medalha-bronze.png" alt="Medalha de bronze">
+                        <figcaption>Terceiro lugar</figcaption>
+                    </figure>
                 </div>
             </div>
         </section>
